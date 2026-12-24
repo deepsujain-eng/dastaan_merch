@@ -8,7 +8,7 @@ A hybrid streetwear capsule and digital archive bridging physical technical appa
 
 Symbolism & Visual System
 
-二七 (27): Japanese kanji for 27, chosen for its balanced, architectural, and iconic form—serving as the core serial stamp (LOG // 027).
+二七 (27): Japanese kanji for 27, chosen for its balanced, architectural, and iconic form—serving as the core serial stamp .
 
 Color Palette: Matte obsidian black and charcoal bases contrasted against synaptic earth-tone waveform graphics (terracotta, ochre, muted teal) and crisp technical white callouts.
 
